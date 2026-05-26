@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planeta</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../JavaScript/utilidades.js"></script>
+    <script src="../JavaScript/consumirapi.js"></script>
+</head>
+<body>
+
+    <nav>
+        <a href="../index.html">Dragon Ball API</a>
+        <ul>
+            <li><a href="../index.html">Personajes</a></li>
+        </ul>
+    </nav>
+
+    <div id="divPlaneta"></div>
+
+    <div id="divPersonajesPlaneta"></div>
+
+    <script>
+        rutaPersonaje = 'personaje.html'
+        rutaPlaneta = 'planeta.html'
+
+        var parametros = new URLSearchParams(window.location.search)
+        var idPlaneta = parametros.get('id')
+        consumirAPIPlaneta(idPlaneta)
+    </script>
+
+</body>
+</html>
